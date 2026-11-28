@@ -37,8 +37,8 @@ button {
     color: #fff;
     margin: 0 auto;
     display: block;
-    border-radius: .5rem;
-    border: 1px solid rgb(0 0 0 /10%);
+    border-radius: 1rem;
+    border: .75px solid rgb(0 0 0 /20%);
 
 }
 
