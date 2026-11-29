@@ -1,15 +1,105 @@
 <!DOCTYPE html>
+<!--this is my webpage for the WWR project-->
 <html lang="en-US">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Coming Soon</title>
+    <meta name="description" content="Information page with instructions to contact Whitehall WWR Co.">
+    <meta name="author" content="Abe Zurita">
+    <title>Whitehall WWR Co |Contact Us</title>
+    <link rel="stylesheet" href="styles/rafting.css">
 </head>
 
 <body>
-    <h1>Coming Soon</h1>
-    <p>This page is currently under construction. Please check back soon.</p>
+    <header>
+        <img src="images/whitehall-wwr-logo.svg" alt="Whitehall co. logo">
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="trips.html">Trips</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+
+
+        <div class="hero">
+            <h1>Whitehall WWR Co </h1>
+
+            <address>
+                123 Main River Street<br>
+                Kolob, California<br>
+                <a href="tel:+19999999999">+1 999-999-9999</a><br>
+                <a href="mailto:info@whitewater.com">info@whitewater.com</a>
+            </address>
+        </div>
+        <div class="contact-layout">
+
+
+            <iframe title="Map showing the location of 123 Main River Street Kolob, California" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3252310.470252494!2d-122.41827253963034!3d37.245703912312344!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x809438b237664427%3A0xf01579f98a35f25a!2sMadera%20County%2C%20CA!5e0!3m2!1sen!2sus!4v1795913658424!5m2!1sen!2sus" width="600" height="450" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            <form>
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email">
+                <fieldset>
+                    <legend>Message Purpose</legend>
+                    <input type="radio" id="general" name="purpose" value="general">
+                    <label for="general">General Inquiry</label>
+                    <input type="radio" id="reservation" name="purpose" value="reservation">
+                    <label for="reservation">Reservation Question</label>
+                    <input type="radio" id="suggestion" name="purpose" value="suggestion">
+                    <label for="suggestion">Website Suggestion</label>
+                </fieldset>
+                <label for="message">Message</label>
+                <textarea name="message" id="message"></textarea>
+                <label class="newsletter" for="newsletter">
+                    <input type="checkbox" id="newsletter" name="newsletter">
+                    Please subscribe me to the monthly newsletter
+                </label>
+
+                <button type="submit">Get in Touch!</button>
+            </form>
+        </div>
+        <section class="adventures">
+            <h2>We Are Here to Serve You</h2>
+            <div class="adventure-gallery">
+                <figure>
+                    <img src="images/WWr/employee1.jpg" alt="Photo of Anthony Smith">
+                    <figcaption>Anthony Smith – Instructor/River Guide</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/WWr/employee2.jpg" alt="Photo of Mario Lopez">
+                    <figcaption>Mario Lopez – Lead River Guide</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/WWr/employee3.jpg" alt="Photo of Andria Corlwell">
+                    <figcaption>Andria Corlwell – Coordinator</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 | Whitehall WWR Co. | Abe Zurita</p>
+        <nav class="socialmedia">
+            <a href="https://facebook.com">
+                <img src="images/WWr/facebook-square.svg" alt="Facebook">
+            </a>
+            <a href="https://linkedin.com">
+                <img src="images/WWr/linkedin-square.svg" alt="linkedin-square">
+            </a>
+            <a href="https://instagram.com">
+                <img src="images/WWr/instagram-square.svg" alt="instagram-square">
+            </a>
+        </nav>
+
+    </footer>
 </body>
 
 </html>
