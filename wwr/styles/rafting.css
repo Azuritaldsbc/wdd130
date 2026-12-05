@@ -390,6 +390,14 @@ tbody tr:nth-child(even) {
         grid-template-columns: 1fr;
         justify-items: center;
         gap: 10px;
+
+        .home-grid,
+        .trip-cards,
+        .contact-layout,
+        .history-layout,
+        .video-layout {
+            grid-template-columns: 1fr;
+        }
     }
 
     header nav ul {
@@ -417,4 +425,22 @@ tbody tr:nth-child(even) {
     .trip-table {
         overflow-x: auto;
     }
+}
+
+.video-section h1 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.video-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    align-items: center;
+}
+
+.video-layout video {
+    width: 100%;
+    display: block;
+    border-radius: 6px;
 }
