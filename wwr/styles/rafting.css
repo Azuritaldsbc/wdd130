@@ -10,7 +10,7 @@
     --button-color: #0a4d68;
     --text-color: #1f2d3a;
     --heading-font: Georgia, serif;
-    --body-font: Roboto, Arial, sans-serif;
+    --body-font: Arial, Helvetica, sans-serif;
 }
 
 body {
@@ -226,6 +226,7 @@ form legend {
 
 label[for="message"],
 form textarea,
+.newsletter,
 form button {
     grid-column: 1 / -1;
 }
