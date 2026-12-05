@@ -7,6 +7,8 @@
 :root {
     --primary-color: #0b3c5d;
     --accent-color: #1d6fa5;
+    --button-color: #0a4d68;
+    --text-color: #1f2d3a;
     --heading-font: Georgia, serif;
     --body-font: Roboto, Arial, sans-serif;
 }
@@ -14,10 +16,15 @@
 body {
     font-size: 16px;
     font-family: var(--body-font);
-    color: var(--accent-color);
+    color: var(--text-color);
+    line-height: 1.5;
     max-width: 1000px;
     margin: 0 auto;
+}
 
+img {
+    max-width: 100%;
+    height: auto;
 }
 
 header,
@@ -39,6 +46,7 @@ header img {
 
 header nav ul {
     display: flex;
+    flex-wrap: wrap;
     list-style: none;
     gap: 25px;
 }
@@ -49,40 +57,27 @@ header nav a {
     font-weight: bold;
 }
 
+header nav a:hover,
+header nav a:focus {
+    text-decoration: underline;
+}
+
 h1,
 h2 {
     font-family: var(--heading-font);
     color: var(--primary-color);
 }
 
-nav,
-p,
-section,
-article {
-    margin: 16px;
-    padding: 8px;
-}
-
-.socialmedia a {
-    text-decoration: none;
-}
-
-.socialmedia img {
-    width: 40px;
-    height: auto;
-}
-
-.hero h1 {
-    position: absolute;
-    top: 0px;
-    left: 0;
-    width: 100%;
-    padding: 12px 30px;
+h2 {
     text-align: center;
-    background-color: rgba(11, 60, 93, 0.6);
-    color: #fff;
-    margin: 0;
+}
 
+p {
+    margin-bottom: 1rem;
+}
+
+main > section {
+    margin: 2rem 16px;
 }
 
 footer {
@@ -92,10 +87,45 @@ footer {
     padding: 15px 20px;
 }
 
+footer p {
+    margin: 0;
+}
+
+.socialmedia {
+    display: flex;
+    gap: 10px;
+}
+
+.socialmedia a {
+    text-decoration: none;
+}
+
+.socialmedia img {
+    width: 40px;
+    height: auto;
+    display: block;
+}
+
+.hero {
+    position: relative;
+}
+
 .hero img {
     display: block;
     width: 100%;
     height: auto;
+}
+
+.hero h1 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 12px 30px;
+    text-align: center;
+    background-color: rgba(11, 60, 93, 0.6);
+    color: #fff;
+    margin: 0;
 }
 
 .hero article {
@@ -107,6 +137,7 @@ footer {
     width: 100%;
     text-align: center;
     margin: 0;
+    padding: 8px;
 }
 
 .hero article img {
@@ -115,8 +146,10 @@ footer {
     float: right;
 }
 
-.hero {
-    position: relative;
+.hero address {
+    padding-top: 80px;
+    text-align: center;
+    font-style: normal;
 }
 
 .history-layout {
@@ -146,20 +179,10 @@ footer {
     height: auto;
 }
 
-h2 {
-    text-align: center;
-}
-
 iframe {
     border: none;
     width: 100%;
     height: 350px;
-}
-
-.hero address {
-    padding-top: 80px;
-    text-align: center;
-    font-style: normal;
 }
 
 .contact-layout {
@@ -172,7 +195,6 @@ iframe {
 form {
     display: grid;
     grid-template-columns: 110px 1fr;
-
     gap: 10px;
     align-items: center;
 }
@@ -204,7 +226,6 @@ form legend {
 
 label[for="message"],
 form textarea,
-.newsletter,
 form button {
     grid-column: 1 / -1;
 }
@@ -214,7 +235,7 @@ form textarea {
 }
 
 form button {
-    padding: 10px;
+    padding: 10px 20px;
     background-color: var(--primary-color);
     color: white;
     border: none;
@@ -223,6 +244,176 @@ form button {
     cursor: pointer;
 }
 
-form button:hover {
+form button:hover,
+form button:focus {
     background-color: var(--accent-color);
+}
+
+.hero-home {
+    position: relative;
+    margin: 0;
+}
+
+.hero-home img {
+    width: 100%;
+    display: block;
+}
+
+.hero-message {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    text-align: center;
+    color: white;
+}
+
+.hero-message h1 {
+    color: white;
+    font-size: clamp(1.8rem, 5vw, 3rem);
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+    margin-bottom: 1.5rem;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: var(--button-color);
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.cta-button:hover,
+.cta-button:focus {
+    background-color: var(--accent-color);
+}
+
+.newsletter {
+    text-align: center;
+}
+
+.newsletter h2 {
+    margin-bottom: 1rem;
+}
+
+.newsletter form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.newsletter input[type="text"],
+.newsletter input[type="email"] {
+    width: auto;
+    flex: 1 1 180px;
+    max-width: 250px;
+}
+
+.home-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: center;
+}
+
+.home-grid img,
+.trip img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    display: block;
+}
+
+.trip-cta {
+    text-align: center;
+}
+
+.trip-cta .cta-button {
+    margin-top: 0.5rem;
+}
+
+.trip-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.trip {
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    overflow: hidden;
+    background: #fff;
+}
+
+.trip h2,
+.trip p {
+    padding: 0 12px;
+}
+
+.trip h2 {
+    margin: 12px 0 8px;
+}
+
+.trip-table h2 {
+    margin-bottom: 1rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: var(--button-color);
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f2f7fa;
+}
+
+@media (max-width: 700px) {
+    header {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        gap: 10px;
+    }
+
+    header nav ul {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .home-grid,
+    .trip-cards,
+    .contact-layout,
+    .history-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .adventure-gallery {
+        flex-direction: column;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .trip-table {
+        overflow-x: auto;
+    }
 }
