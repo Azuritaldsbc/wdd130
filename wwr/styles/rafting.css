@@ -385,6 +385,25 @@ tbody tr:nth-child(even) {
     background-color: #f2f7fa;
 }
 
+.ribbon {
+    width: 100%;
+    margin: 0;
+    padding: 12px 30px;
+    text-align: center;
+    background-color: rgba(11, 60, 93, 0.6);
+    color: #fff;
+    font-family: var(--heading-font);
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.hero-home .ribbon {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
 @media (max-width: 700px) {
     header {
         grid-template-columns: 1fr;
